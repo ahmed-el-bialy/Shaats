@@ -1,9 +1,10 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
+import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 import 'package:shaats/Views/Chat_View.dart';
 import 'package:shaats/Views/Sing_In_View.dart';
 import 'package:shaats/Views/Sing_Up_View.dart';
-import 'package:firebase_core/firebase_core.dart';
+
 import 'firebase_options.dart';
 
 
@@ -12,7 +13,7 @@ void main()async {
   await Firebase.initializeApp(
     options: DefaultFirebaseOptions.currentPlatform,
   );
-  var db = FirebaseFirestore.instance;
+  FirebaseFirestore.instance;
   runApp(const Shaats());
 }
 
